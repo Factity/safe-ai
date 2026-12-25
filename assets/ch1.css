@@ -1,0 +1,51 @@
+/* Chapter 1. Figure colours and the few parts the added sections need. The page's own theme stays in aiasathreat.html. */
+.ch1{--f-bg:#111311;--f-panel:#1c1f1c;--f-ink:#f0f0ee;--f-mute:#9da097;--f-grid:#262926;--f-a:#3ecf5a;--f-b:#e8891a;--f-c:#7ec8e3;--f-d:#b79cf2;--f-bad:#ff6b52;--f-ok:#5ddf76;--f-font:'Inter',sans-serif;--f-mono:'JetBrains Mono',monospace;--acc:#3ecf5a;--fig-rule:rgba(255,255,255,.14);--fig-soft:#c8cac4}
+body.ch1.light-mode,[data-theme=light] .ch1{--f-bg:#fdf4dc;--f-panel:#f3e6c1;--f-ink:#1a1814;--f-mute:#6b6557;--f-grid:#e6d9b5;--f-a:#1a3a5c;--f-b:#a85c08;--f-c:#2b7f95;--f-d:#7a4a9c;--f-bad:#a32015;--f-ok:#2c7a3d;--acc:#1a3a5c;--fig-rule:rgba(26,24,20,.22);--fig-soft:#3d392f}
+.ch1 .fig{margin:2rem 0 2.4rem;background:var(--f-bg);border:1px solid var(--fig-rule);min-width:0;color:var(--f-ink)}
+.ch1 .fig-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:.2rem .9rem;padding:.75rem 1rem .5rem;font-family:var(--f-font);font-size:.9rem;line-height:1.35}
+.ch1 .fig-no{color:var(--acc);font-family:var(--f-mono);font-size:.78rem;white-space:nowrap}
+.ch1 .fig-title{font-family:'Special Elite',serif;font-size:1.02rem;flex:1 1 12rem}
+.ch1 .fig-btns{display:flex;gap:.35rem}
+.ch1 .fig-btns button,.ch1 .ctl-set button{background:none;color:inherit;border:1px solid var(--fig-rule);border-radius:2px;padding:.2rem .65rem;font-size:.8rem;font-family:var(--f-font);min-height:28px;cursor:pointer}
+.ch1 .fig-btns button:hover,.ch1 .ctl-set button:hover{border-color:var(--acc)}
+.ch1 .fig button:focus-visible,.ch1 .fig input:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.ch1 .fig-stage{padding:0 .5rem;min-width:0}.ch1 .fig-stage canvas{display:block;width:100%;touch-action:pan-y}
+.ch1 .fig-ctl{display:flex;flex-wrap:wrap;gap:.7rem 1.4rem;padding:.5rem 1rem .3rem;font-family:var(--f-font);font-size:.84rem;line-height:1.45;align-items:end}
+.ch1 .fig-ctl label{display:grid;grid-template-columns:1fr auto;gap:.1rem .8rem;flex:1 1 170px;max-width:290px;margin:0}
+.ch1 .fig-ctl output{font-family:var(--f-mono);font-size:.8rem;padding:0}
+.ch1 .fig-ctl input{grid-column:1/-1;width:100%;accent-color:var(--acc);height:24px;margin:0}
+.ch1 .ctl-set{display:flex;flex-wrap:wrap;gap:.35rem;align-items:center}.ch1 .ctl-set span{margin-right:.35rem}
+.ch1 .ctl-set button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--f-bg)}
+.ch1 .fig-read{padding:.25rem 1rem 0;font-family:var(--f-font);font-size:.88rem;line-height:1.55;color:var(--fig-soft)}.ch1 .fig-read:empty{display:none}
+.ch1 .fig-read b{color:var(--f-ink);font-weight:600;font-variant-numeric:tabular-nums}
+.ch1 .fig figcaption{padding:.65rem 1rem .95rem;font-size:.88rem;line-height:1.6;color:var(--f-mute);font-family:var(--f-font)}
+.ch1 .fig-missing{display:none}
+.ch1 .sub-no{font-family:var(--f-mono);font-size:.72em;opacity:.75;margin-right:.6em;letter-spacing:0}
+.ch1 .new-sub{scroll-margin-top:5rem}
+.ch1 .new-sub blockquote{margin:1.4rem 0;padding:.2rem 0 .2rem 1.2rem;border-left:2px solid var(--acc);font-style:italic}
+.ch1 .new-sub table td,.ch1 .new-sub table th{white-space:normal;vertical-align:top}
+.ch1 .new-sub .eq-block{overflow-x:auto;overflow-y:hidden}
+.ch1 .new-sub sup a,.ch1 .prose sup a{color:var(--acc);text-decoration:none;padding:0 .1em}
+@media(max-width:600px){.ch1 .fig{margin-left:-.5rem;margin-right:-.5rem}.ch1 .fig-stage{padding:0 .25rem}}
+@media(prefers-reduced-motion:reduce){.ch1 *{scroll-behavior:auto!important}}
+.ch1 .anchor{display:block;height:0;scroll-margin-top:4.5rem}
+.ch1 [id]{scroll-margin-top:4.5rem}
+/* these two parts sit between plain paragraphs of section III, so they take the same type */
+.ch1 #related .prose>p,.ch1 #limits .prose>p{color:inherit;font-size:inherit}
+.ch1 #related .prose>p strong,.ch1 #limits .prose>p strong{color:inherit}
+/* the appendix links were dark blue on black */
+.ch1:not(.light-mode) .preview-link,.ch1:not(.light-mode) .preview-link:hover{color:#5ddf76;border-bottom-color:#5ddf76}
+.ch1 .toc-list .toc-sub a.active{color:var(--accent)}
+.ch1 .ch1-list{color:var(--ink2);margin:0 0 1.4rem;padding-left:1.6rem;font-size:1.1rem}.ch1 .ch1-list li{margin:.35rem 0}
+.ch1 .ch1-note{font-family:var(--f-font);font-size:.82rem;color:var(--f-mute)}
+/* long formulas and links scroll or wrap inside their own box, so a phone page never moves sideways */
+.ch1 .step-body{min-width:0;overflow-x:auto;overflow-y:hidden}
+.ch1 .footnotes a{overflow-wrap:anywhere}
+@media(min-width:1024px){.ch1 .toc-sidebar .toc-list a{padding-right:.9rem}}
+/* sections 1.4 to 1.7 open here and continue on their own pages */
+.ch1 .ch1-parts{list-style:none;margin:1.6rem 0 1.2rem;padding:0;columns:2;column-gap:2.2rem;font-family:var(--f-font);font-size:.92rem;line-height:1.4}.ch1 .ch1-parts li{break-inside:avoid}.ch1 .ch1-parts a{display:flex;gap:.7rem;padding:.4rem 0;text-decoration:none;color:var(--fig-soft)}.ch1 .ch1-parts a:hover{color:var(--acc)}.ch1 .ch1-parts span{font-family:var(--f-mono);color:var(--acc);flex:0 0 3.2em}
+.ch1 .ch1-go{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;align-items:baseline;font-family:var(--f-font);font-size:.95rem;margin:0 0 1rem}.ch1 .ch1-go a{font-weight:600;background:var(--acc);color:var(--f-bg);padding:.6rem 1.15rem;text-decoration:none;border-radius:2px}.ch1 .ch1-go span{color:var(--f-mute);font-size:.86rem}
+@media(max-width:600px){.ch1 .ch1-parts{columns:1}}
+.ch1-all{list-style:none;margin:1.1rem 0 .35rem;font:500 .66rem/1.4 'Inter',sans-serif;letter-spacing:.1em;text-transform:uppercase;opacity:.6}
+.toc-list li.now>a,#mobileTocList li.now>a{font-weight:700;color:var(--accent,#3ddc64)}
+.chapter-section>h2>a{color:inherit;text-decoration:none}.chapter-section>h2>a:hover{text-decoration:underline}
